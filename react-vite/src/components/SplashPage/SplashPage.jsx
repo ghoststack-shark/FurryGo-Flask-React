@@ -12,16 +12,16 @@ const SplashPage = () => {
   }, [dispatch]);
 
   return (
-    <div>
+    <div className="content-container">
       <h1>All Places</h1>
-      <div className="SpotsContainer">
+      <div className="spots-container">
         {spots?.map((spot) => (
-          <div key={spot.id} className="SpotsContainerDiv">
+          <div key={spot.id} className="spots-container-div">
             <SpotSimpleView spot={spot} />
           </div>
         ))}
       </div>
-      <footer className="splashPageFooter">
+      <footer className="splash-page-footer">
         <p>©2024 Developed by Eddie Ding for educational purpose.</p>
         <div>
           <a
